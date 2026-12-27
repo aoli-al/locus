@@ -1,0 +1,14 @@
+[package]
+name = "locus"
+version = "0.1.0"
+edition = "2024"
+description = "A GeoClue-compatible location provider with a network latency fallback"
+
+[dependencies]
+clap = { version = "4.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context"] }
+curl = { version = "0.4", default-features = false }
+dbus = "0.9"
+dbus-crossroads = "0.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tz-rs = "0.7"

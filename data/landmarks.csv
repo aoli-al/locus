@@ -1,0 +1,66 @@
+host,latitude,longitude,city
+hon-hi-us-ping.vultr.com,21.31,-157.86,Honolulu
+lg-van.gthost.com,49.28,-123.12,Vancouver
+us-sea-1.linodeobjects.com,47.61,-122.33,Seattle
+hil-speed.hetzner.com,45.52,-122.99,Hillsboro
+sfo3.digitaloceanspaces.com,37.77,-122.42,San Francisco
+sjo-ca-us-ping.vultr.com,37.34,-121.89,San Jose
+us-lax-4.linodeobjects.com,34.05,-118.24,Los Angeles
+speedtest.lv.buyvm.net,36.17,-115.14,Las Vegas
+lg.slc2.hosteons.com,40.76,-111.89,Salt Lake City
+objectstorage.us-phoenix-1.oraclecloud.com,33.45,-112.07,Phoenix
+s3.ca-west-1.amazonaws.com,51.05,-114.07,Calgary
+lg-den.gthost.com,39.74,-104.99,Denver
+tx-us-ping.vultr.com,32.78,-96.80,Dallas
+mkc1.digitaloceanspaces.com,39.10,-94.58,Kansas City
+us-ord-10.linodeobjects.com,41.88,-87.63,Chicago
+tor-ca-ping.vultr.com,43.65,-79.38,Toronto
+s3.us-east-2.amazonaws.com,39.96,-83.00,Columbus
+ga-us-ping.vultr.com,33.75,-84.39,Atlanta
+us-mia-1.linodeobjects.com,25.76,-80.19,Miami
+ash-speed.hetzner.com,39.04,-77.49,Ashburn
+nj-us-ping.vultr.com,40.74,-74.17,Newark
+objectstorage.ca-montreal-1.oraclecloud.com,45.50,-73.57,Montréal
+objectstorage.mx-monterrey-1.oraclecloud.com,25.69,-100.32,Monterrey
+mex-mx-ping.vultr.com,19.43,-99.13,Mexico City
+objectstorage.sa-bogota-1.oraclecloud.com,4.71,-74.07,Bogotá
+scl-cl-ping.vultr.com,-33.45,-70.67,Santiago
+s3.sa-east-1.amazonaws.com,-23.55,-46.63,São Paulo
+s3.eu-west-1.amazonaws.com,53.35,-6.26,Dublin
+lon-gb-ping.vultr.com,51.51,-0.13,London
+mad-es-ping.vultr.com,40.42,-3.70,Madrid
+par-fr-ping.vultr.com,48.86,2.35,Paris
+ams-nl-ping.vultr.com,52.37,4.90,Amsterdam
+s3.eu-central-1.amazonaws.com,50.11,8.68,Frankfurt
+objectstorage.eu-zurich-1.oraclecloud.com,47.38,8.54,Zurich
+s3.eu-south-1.amazonaws.com,45.46,9.19,Milan
+se-sto-1.linodeobjects.com,59.33,18.07,Stockholm
+waw-pl-ping.vultr.com,52.23,21.01,Warsaw
+ro-lg.shockhosting.com,44.43,26.10,Bucharest
+hel1-speed.hetzner.com,60.17,24.94,Helsinki
+objectstorage.af-casablanca-1.oraclecloud.com,33.57,-7.59,Casablanca
+s3.af-south-1.amazonaws.com,-33.92,18.42,Cape Town
+jnb-za-ping.vultr.com,-26.20,28.05,Johannesburg
+tlv-il-ping.vultr.com,32.09,34.78,Tel Aviv
+objectstorage.me-jeddah-1.oraclecloud.com,21.49,39.19,Jeddah
+objectstorage.me-riyadh-1.oraclecloud.com,24.71,46.68,Riyadh
+objectstorage.me-dubai-1.oraclecloud.com,25.20,55.27,Dubai
+bom-in-ping.vultr.com,19.08,72.88,Mumbai
+del-in-ping.vultr.com,28.61,77.21,New Delhi
+s3.ap-south-2.amazonaws.com,17.39,78.49,Hyderabad
+blr-in-ping.vultr.com,12.97,77.59,Bengaluru
+s3.ap-southeast-7.amazonaws.com,13.76,100.50,Bangkok
+s3.ap-southeast-5.amazonaws.com,3.14,101.69,Kuala Lumpur
+sgp-ping.vultr.com,1.35,103.82,Singapore
+s3.ap-southeast-3.amazonaws.com,-6.21,106.85,Jakarta
+s3.ap-east-1.amazonaws.com,22.32,114.17,Hong Kong
+s3.ap-east-2.amazonaws.com,25.03,121.57,Taipei
+sel-kor-ping.vultr.com,37.57,126.98,Seoul
+objectstorage.ap-osaka-1.oraclecloud.com,34.69,135.50,Osaka
+hnd-jp-ping.vultr.com,35.68,139.69,Tokyo
+perth-lg.hostuniversal.com.au,-31.95,115.86,Perth
+adelaide-lg.hostuniversal.com.au,-34.93,138.60,Adelaide
+mel-au-ping.vultr.com,-37.81,144.96,Melbourne
+s3.ap-southeast-2.amazonaws.com,-33.87,151.21,Sydney
+brisbane-lg.hostuniversal.com.au,-27.47,153.03,Brisbane
+s3.ap-southeast-6.amazonaws.com,-36.85,174.76,Auckland

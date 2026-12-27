@@ -1,0 +1,7 @@
+Locus uses data from GeoNames (https://www.geonames.org/), licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The build extracts latitude, longitude and timezone from the cities15000
+snapshot distributed in geonamescache 3.0.2 and converts them to TSV.
+https://github.com/yaph/geonamescache

@@ -1,0 +1,4 @@
+[
+  { "type": "static", "path": "tests/missing" },
+  { "type": "static", "path": "tests/geolocation" }
+]
